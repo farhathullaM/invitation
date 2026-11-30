@@ -2,21 +2,23 @@ import { useState, useEffect } from "react";
 
 const NIKKAH = {
   title: "Nikkah",
-  time: "05:00 PM",
-  place: "Hiza Convention Center",
-  area: "Udirampoyil",
-  map: "https://maps.app.goo.gl/ktKtg1LwXNGYUemk9",
+  time: "11:00 AM",
+  place: "Qatar Auditorium",
+  area: "Thirunavaya",
+  map: "https://maps.app.goo.gl/14ZjkA25fCBgzchw7?g_st=aw",
+  date: '20 December 2026'
 };
 
-// const RECEPTION = {
-//   title: "Reception",
-//   time: "11:30 AM onwards",
-//   place: "VMM Arcade",
-//   area: "Karappuram",
-//   map: "https://maps.app.goo.gl/zUXF9jAb2gzvixps6?g_st=ic",
-// };
+const RECEPTION = {
+  title: "Reception",
+  time: "11:30 AM onwards",
+  place: "Levante convention centre",
+  area: "Kuttikkad",
+  map: "https://maps.app.goo.gl/2QoCzrERwoSczLL26?g_st=aw",
+  date: '27 December 2026'
+};
 
-const TARGET = new Date("2026-11-16T17:00:00+05:30").getTime();
+const TARGET = new Date("2026-12-20T11:00:00+05:30").getTime();
 
 const Divider = () => (
   <div className="flex items-center justify-center gap-3 my-6 w-48 mx-auto">
@@ -66,12 +68,13 @@ function Countdown() {
   );
 }
 
-function EventCard({ title, time, place, area, map }:{
+function EventCard({ title, time, place, area, map, date }:{
   title: string;
   time: string;
   place: string;
   area: string;
   map: string;
+  date: string;
 }) {
   const [copied, setCopied] = useState(false);
 
@@ -89,7 +92,7 @@ function EventCard({ title, time, place, area, map }:{
   return (
     <div className="card p-6 w-full flex flex-col items-center text-center">
       <Label>{title}</Label>
-      <p className="text-lg italic mt-2">16 November 2026</p>
+      <p className="text-lg italic mt-2">{date}</p>
       <p className="text-2xl font-semibold mt-1">{time}</p>
       <div className="rule w-full my-4" />
       <p className="tracking-[.2em] uppercase text-lg font-semibold">{place}</p>
@@ -141,22 +144,22 @@ export default function App() {
           </p>
           <Divider />
           <h1 className="text-4xl tracking-[.2em] uppercase font-semibold">
-            NIKKAH
+            Wedding
           </h1>
           <p className="tracking-[.4em] uppercase text-sm mt-1">Invitation</p>
           <Divider />
           <p className="italic text-[#6b7a5c] leading-relaxed">
             With the blessings of Allah and the love and prayers of our
-            families, you are warmly invited to the nikkah of
+            families, you are warmly invited to the Wedding of
           </p>
-          <h2 className="script text-6xl mt-6 leading-tight">Faris</h2>
+          <h2 className="script text-6xl mt-6 leading-tight mb-1">Jasil </h2>
             
-              <p>S/O Hyderkutty &amp; Ansar Beegum</p> 
+              <p>S/O Jafar VP &amp; Nishida Mol</p>
            
           <p className="script text-5xl text-[#b08a45] my-4">&amp;</p>
-          <h2 className="script text-6xl leading-tight">Shifa</h2>
+          <h2 className="script text-6xl leading-tight">Hiba Sherin </h2>
        
-            <p>D/O Gafoor M  &amp; Haseena </p>
+            <p>D/O Mohammed Musthafa  &amp; Shajitha</p>
           
         </section>
 
@@ -195,11 +198,11 @@ export default function App() {
           >
             {revealed ? (
               <span className="fade flex flex-col items-center">
-                <span className="text-4xl font-semibold">16</span>
+                <span className="text-4xl font-semibold">20</span>
                 <span className="tracking-[.3em] uppercase text-sm">
-                  November 2026
+                  December 2026
                 </span>
-                <span className="italic mt-1">Monday</span>
+                <span className="italic mt-1">Sunday</span>
               </span>
             ) : (
               <span className="flex flex-col items-center">
@@ -223,7 +226,7 @@ export default function App() {
         <section className="mt-8 w-full flex flex-col items-center gap-6">
           <h3 className="script text-5xl text-[#a37b3a]">Where Hearts Meet</h3>
           <EventCard {...NIKKAH} />
-          {/* <EventCard {...RECEPTION} /> */}
+          <EventCard {...RECEPTION} />
         </section>
 
         <Divider />
@@ -234,7 +237,7 @@ export default function App() {
           Your presence and duas will make our day complete.
         </p>
         <p className="mt-6 tracking-[.3em] uppercase text-xs text-[#a37b3a]">
-          Faris  &amp; Shifa
+          Jasil &amp; Hiba Sherin · 2026
         </p>
       </main>
     </div>

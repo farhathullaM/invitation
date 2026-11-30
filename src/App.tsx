@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const NIKKAH = {
   title: "Nikkah",
-  time: "11:00 AM",
+  time: "04:00 PM",
   place: "Qatar Auditorium",
   area: "Thirunavaya",
   map: "https://maps.app.goo.gl/14ZjkA25fCBgzchw7?g_st=aw",
@@ -11,14 +11,14 @@ const NIKKAH = {
 
 const RECEPTION = {
   title: "Reception",
-  time: "11:30 AM onwards",
+  time: "12:00 AM onwards",
   place: "Levante convention centre",
   area: "Kuttikkad",
   map: "https://maps.app.goo.gl/2QoCzrERwoSczLL26?g_st=aw",
   date: '27 December 2026'
 };
 
-const TARGET = new Date("2026-12-20T11:00:00+05:30").getTime();
+const TARGET = new Date("2026-12-20T16:00:00+05:30").getTime();
 
 const Divider = () => (
   <div className="flex items-center justify-center gap-3 my-6 w-48 mx-auto">

@@ -3,20 +3,20 @@ import { useState, useEffect } from "react";
 const NIKKAH = {
   title: "Nikkah",
   time: "11:00 AM",
-  place: "Sunni Juma Masjid",
-  area: "Chamapparambu",
-  map: "https://maps.app.goo.gl/ycfx67ncyPtSgi6BA?g_st=ic",
+  place: "Qatar Auditorium",
+  area: "Thirunavaya",
+  map: "https://maps.app.goo.gl/14ZjkA25fCBgzchw7?g_st=aw",
 };
 
 const RECEPTION = {
   title: "Reception",
   time: "11:30 AM onwards",
-  place: "VMM Arcade",
-  area: "Karappuram",
-  map: "https://maps.app.goo.gl/zUXF9jAb2gzvixps6?g_st=ic",
+  place: "Levante convention centre",
+  area: "Kuttikkad",
+  map: "https://maps.app.goo.gl/2QoCzrERwoSczLL26?g_st=aw",
 };
 
-const TARGET = new Date("2026-11-12T11:00:00+05:30").getTime();
+const TARGET = new Date("2026-12-20T11:00:00+05:30").getTime();
 
 const Divider = () => (
   <div className="flex items-center justify-center gap-3 my-6 w-48 mx-auto">
@@ -89,7 +89,7 @@ function EventCard({ title, time, place, area, map }:{
   return (
     <div className="card p-6 w-full flex flex-col items-center text-center">
       <Label>{title}</Label>
-      <p className="text-lg italic mt-2">12 November 2026</p>
+      <p className="text-lg italic mt-2">20 December 2026</p>
       <p className="text-2xl font-semibold mt-1">{time}</p>
       <div className="rule w-full my-4" />
       <p className="tracking-[.2em] uppercase text-lg font-semibold">{place}</p>
@@ -151,12 +151,12 @@ export default function App() {
           </p>
           <h2 className="script text-6xl mt-6 leading-tight mb-1">Jasil </h2>
             
-              <p>D/O Jafar VP &amp; Nishida Mol</p>
+              <p>S/O Jafar VP &amp; Nishida Mol</p>
            
           <p className="script text-5xl text-[#b08a45] my-4">&amp;</p>
           <h2 className="script text-6xl leading-tight">Hiba Sherin </h2>
        
-            <p>S/O Mohammed Musthafa  &amp; Shajitha</p>
+            <p>D/O Mohammed Musthafa  &amp; Shajitha</p>
           
         </section>
 
@@ -195,11 +195,11 @@ export default function App() {
           >
             {revealed ? (
               <span className="fade flex flex-col items-center">
-                <span className="text-4xl font-semibold">27</span>
+                <span className="text-4xl font-semibold">20</span>
                 <span className="tracking-[.3em] uppercase text-sm">
                   December 2026
                 </span>
-                <span className="italic mt-1">Thursday</span>
+                <span className="italic mt-1">Sunday</span>
               </span>
             ) : (
               <span className="flex flex-col items-center">
